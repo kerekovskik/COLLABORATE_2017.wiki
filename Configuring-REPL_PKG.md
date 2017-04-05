@@ -121,7 +121,7 @@ Here is an example of installing the objects in a particular PDB
     CON_NAME
     ------------------------------
     PORCL1
-SQL> @install.sql
+    SQL> @install.sql
 
 # Initiating a database for DML capture (11g)
 
