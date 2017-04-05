@@ -254,6 +254,7 @@ The database link can be tested by issuing the following sql which should return
     PORCL1
 
 Assuming that you have a table **KKEREKOVSKI.HOBBIES** in container **PORCL1** which you want to configure for replication, you can use the following procedure call as the replication user to add the table to the list of monitored tables.
+
     SQL> set serveroutput on;
     SQL> exec repl_pkg.add_table('KKEREKOVSKI','HOBBIES','PORCL1');
     Primary Key logging for table KKEREKOVSKI.HOBBIES is now enabled in container
