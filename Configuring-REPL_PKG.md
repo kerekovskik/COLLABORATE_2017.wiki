@@ -99,6 +99,7 @@ Log out and log back in as the replication user you created.
 
 Install the database objects in CDB$ROOT and in every container that you will be replicating changed to and from. 
 Here is an example of installing the database objects in CDB$ROOT
+
     SQL> show con_name
     
     CON_NAME
@@ -110,6 +111,7 @@ Here is an example of installing the database objects in CDB$ROOT
 
 
 Here is an example of installing the objects in a particular PDB
+
     SQL> alter session set container=PORCL1;
     
     Session altered.
