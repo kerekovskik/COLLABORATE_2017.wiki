@@ -127,6 +127,8 @@ Here is an example of installing the objects in a particular PDB
 
 Enable minimum level supplemental log data at the database level.
 This will require you to connect as SYSDBA or a user with the appropriate privilege.
+
+
     [oracle@lgmnrdemo repl]$ sqlplus / as sysdba
     
     SQL*Plus: Release 11.2.0.4.0 Production on Wed Apr 5 14:37:21 2017
